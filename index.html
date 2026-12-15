@@ -11,7 +11,7 @@
 <meta property="og:url" content="https://sushandhewaju.com.np/">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Sushan Dhewaju","url":"https://sushandhewaju.com.np/","email":"mailto:dhewaju.sushan@gmail.com","jobTitle":"Network and Systems Engineer","address":{"@type":"PostalAddress","addressLocality":"Hobart","addressRegion":"TAS","addressCountry":"AU"},"sameAs":["https://github.com/sushandhewaju"],"alumniOf":["University of Tasmania","London Metropolitan University"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Sushan Dhewaju","url":"https://sushandhewaju.com.np/","email":"mailto:dhewaju.sushan@gmail.com","jobTitle":"Network and Systems Engineer","address":{"@type":"PostalAddress","addressLocality":"Hobart","addressRegion":"TAS","addressCountry":"AU"},"sameAs":["https://github.com/sushandhewaju","https://www.linkedin.com/in/sushan-dhewaju"],"alumniOf":["University of Tasmania","London Metropolitan University"]}</script>
 <script>try{var t=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark')}catch(e){var t='dark'}document.documentElement.dataset.theme=t</script>
 <style>
 :root{--bg:#090D16;--card:#111827;--line:#1E293B;--text:#F8FAFC;--mute:#94A3B8;--acc:#38BDF8;--ok:#10B981;--mono:"JetBrains Mono","Fira Code",ui-monospace,monospace}
@@ -36,6 +36,10 @@ h1{font-size:clamp(2.2rem,6vw,3.8rem);line-height:1.08;letter-spacing:-.03em;max
 h2{font-size:clamp(1.5rem,3vw,2rem);margin-bottom:1.5rem}
 h3{font-size:1.05rem}
 p{color:var(--mute);max-width:68ch}
+.role{color:var(--text);font:600 clamp(1.1rem,3.2vw,1.5rem)/1.35 var(--mono);margin-top:1.25rem;min-height:4.1em}
+.cur{color:var(--acc);animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+@media(min-width:700px){.role{min-height:2.8em}}
 .lead{font-size:1.15rem;margin:1.25rem 0 1.75rem}
 .row{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center}
 .status{color:var(--ok);font-family:var(--mono);font-size:.85rem;margin-top:1.5rem}
@@ -71,8 +75,11 @@ li{grid-template-columns:1fr;gap:.25rem}
 <main class="wrap">
 <section id="top">
 <h1>Network, systems and infrastructure engineer</h1>
+<p class="role" id="role" aria-label="I am a Network Engineer, Web Designer and IT Professional, currently into AI Prompt Engineering."><span id="typed" aria-hidden="true">I am a Network Engineer, Web Designer and IT Professional, currently into AI Prompt Engineering.</span><span class="cur" aria-hidden="true">|</span></p>
 <p class="lead">I have run ISP backbone routing and fault monitoring in a NOC, build Windows Server and hybrid identity labs, and write web applications. I hold a Master of IT and Systems from the University of Tasmania.</p>
-<div class="row"><a class="btn main" href="mailto:dhewaju.sushan@gmail.com">Email me</a><a class="btn" href="https://github.com/sushandhewaju">View GitHub</a></div>
+<div class="row"><a class="btn main" href="mailto:dhewaju.sushan@gmail.com">Email me</a><a class="btn" href="https://github.com/sushandhewaju">View GitHub</a>
+<!-- TODO: Replace with exact LinkedIn vanity URL if different -->
+<a class="btn" href="https://www.linkedin.com/in/sushan-dhewaju" target="_blank" rel="noopener noreferrer"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="vertical-align:-2px;margin-right:.4rem"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 110-4.12 2.06 2.06 0 010 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>LinkedIn</a></div>
 <p class="status">● Open to network, systems, NOC, support and cyber security roles. Hobart, Tasmania.</p>
 </section>
 
@@ -109,7 +116,9 @@ li{grid-template-columns:1fr;gap:.25rem}
 
 <section id="contact"><h2>Contact</h2>
 <p>Hiring for a network, systems or support role? Email me.</p>
-<div class="row" style="margin-top:1.25rem"><a class="btn main" href="mailto:dhewaju.sushan@gmail.com">dhewaju.sushan@gmail.com</a><button id="copy">Copy email</button><span id="toast" role="status"></span></div>
+<div class="row" style="margin-top:1.25rem"><a class="btn main" href="mailto:dhewaju.sushan@gmail.com">dhewaju.sushan@gmail.com</a><button id="copy">Copy email</button>
+<!-- TODO: Replace with exact LinkedIn vanity URL if different -->
+<a class="btn" href="https://www.linkedin.com/in/sushan-dhewaju" target="_blank" rel="noopener noreferrer"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="vertical-align:-2px;margin-right:.4rem"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 110-4.12 2.06 2.06 0 010 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>LinkedIn</a><span id="toast" role="status"></span></div>
 </section>
 </main>
 <footer class="wrap">© 2026 Sushan Dhewaju</footer>
@@ -124,6 +133,13 @@ $$('[data-f]').forEach(b=>b.onclick=()=>{const f=b.dataset.f;$$('[data-f]').forE
 $('#copy').onclick=async()=>{let m='Email copied';try{await navigator.clipboard.writeText('dhewaju.sushan@gmail.com')}catch(e){m='Copy failed. Select the address instead.'}$('#toast').textContent=m;setTimeout(()=>$('#toast').textContent='',2500)};
 const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)$$('nav a').forEach(a=>a.classList.toggle('on',a.hash==='#'+e.target.id))}),{rootMargin:'-40% 0px -55%'});
 $$('main section').forEach(s=>spy.observe(s));
+const typed=$('#typed'),cur=document.querySelector('.cur');
+if(matchMedia('(prefers-reduced-motion: reduce)').matches){cur.hidden=true}else{
+const ph=['I am a Network Engineer','I am a Web Designer','I am an IT Professional','I am currently into AI Prompt Engineering'];
+let i=0,n=0,del=false;
+(function tick(){const t=ph[i];n+=del?-1:1;typed.textContent=t.slice(0,n);let d=del?30:65;
+if(!del&&n===t.length){del=true;d=2200}else if(del&&n===0){del=false;i=(i+1)%ph.length;d=350}
+setTimeout(tick,d)})();}
 </script>
 </body>
 </html>
